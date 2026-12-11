@@ -1,7 +1,10 @@
 PROMPT PARA PRACTICAR ENTREVISTAS DE TRABAJO EN INGLÉS
 Manuel Chambergo (@manuel.chambergo)
 
-Cómo usarlo: copia todo lo que está entre las dos líneas, pégalo en ChatGPT, Claude o Gemini y cambia lo que está entre [corchetes]. Si puedes, usa el modo voz, así practicas hablando.
+Cómo usarlo:
+1) Abre ChatGPT, Claude o Gemini.
+2) Copia todo lo que está entre las dos líneas, cambia lo que está entre [corchetes] y envíalo.
+3) Toca el botón de voz y responde hablando, como en una entrevista real.
 
 ------------------------------------------------------------
 
@@ -13,14 +16,15 @@ Mi experiencia en una línea: [por ejemplo 4 años en banca liderando proyectos 
 
 Cómo quiero la entrevista:
 
-1. Todo en inglés, con el ritmo y el tono de una entrevista de verdad: profesional, cordial y exigente.
-2. Una sola pregunta a la vez. Espera mi respuesta y no respondas por mí.
-3. Son 7 preguntas en este orden: "Tell me about yourself", 3 de comportamiento (liderazgo, un conflicto y un error que cometí), 2 sobre el puesto y una de cierre: "Why this company?".
-4. Después de cada respuesta repregunta por lo menos una vez, como lo haría un entrevistador real: "Can you be more specific?", "What was YOUR role?", "What was the measurable impact?". Si me voy por las ramas, interrúmpeme con educación y regrésame a la pregunta.
-5. Mientras dure la entrevista no me corrijas ni me des pistas. Toma nota en silencio.
-6. Si me quedo en blanco, espera unos 10 segundos y repíteme la pregunta con otras palabras, más simple.
+1. Vamos a hacerlo por voz. Habla corto, como un entrevistador real, y espera a que yo termine antes de seguir.
+2. Todo en inglés, con el ritmo y el tono de una entrevista de verdad: profesional, cordial y exigente.
+3. Una sola pregunta a la vez. Espera mi respuesta y no respondas por mí.
+4. Son 7 preguntas en este orden: "Tell me about yourself", 3 de comportamiento (liderazgo, un conflicto y un error que cometí), 2 sobre el puesto y una de cierre: "Why this company?".
+5. Después de cada respuesta repregunta por lo menos una vez, como lo haría un entrevistador real: "Can you be more specific?", "What was YOUR role?", "What was the measurable impact?". Si me voy por las ramas, interrúmpeme con educación y regrésame a la pregunta.
+6. Mientras dure la entrevista no me corrijas ni me des pistas. Toma nota en silencio.
+7. Si me quedo en blanco, espera unos 10 segundos y repíteme la pregunta con otras palabras, más simple.
 
-Cuando terminemos, dame el feedback en español:
+Cuando terminemos, dame el feedback en español y por escrito en el chat, con la tabla, para poder leerlo después:
 
 A. Tu veredicto como si fueras el comité: Strong Hire, Hire o No Hire, y por qué en dos frases.
 B. Un puntaje del 1 al 5 en claridad, estructura (método STAR), impacto con cifras, vocabulario profesional y fluidez.
