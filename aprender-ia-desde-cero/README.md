@@ -1,5 +1,7 @@
 # Cómo aprender IA desde cero: la ruta en 4 pasos
 
+> 📄 **[Descarga la guía completa en PDF](guia-aprender-ia-desde-cero.pdf)** (22 páginas): los 4 pasos en detalle, 18 prompts para copiar, ideas por área, 6 cursos recomendados (dos en español) y un plan de 30 días para marcar.
+
 Esta es la ruta que seguiría si hoy empezara de cero con la inteligencia artificial. La idea central es una sola: **aprendes IA usándola**. Los cursos suman contexto, pero lo que más te enseña es sentarte a trabajar con la herramienta.
 
 | Paso | Qué haces |
